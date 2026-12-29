@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Токтаулов Манат — юрист по гражданскому и административному праву, Астана</title>
+<meta name="description" content="Правовая помощь в сферах гражданского и административного права в Астане. Более 20 лет в органах прокуратуры. Консультации, документы, защита интересов в судах и госорганах.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ==== Токены, снятые с nikolaikuleshov.com ==== */
+:root{
+  --navy:#091327;      /* основной тёмный: текст, кнопки-плюсы, шапка-кнопка */
+  --red:#a61e2b;       /* акцент: кнопки, точки, ссылки */
+  --red2:#c12837;      /* hover акцента */
+  --gray:#898b90;      /* второстепенный текст, меню */
+  --gray2:#767980;
+  --light:#f3f3f5;     /* плашки-метки, карточки */
+  --light2:#eeeef5;    /* иконки-кнопки в шапке */
+  --card:#f7f7f7;      /* карточки внутри тёмных блоков */
+  --line:#e8eaed;
+  --head:'Manrope',Arial,sans-serif;
+  --text:'Inter',Arial,sans-serif;
+  --grad-hero:linear-gradient(180deg,#0b0f1d 0%,#2a1121 45%,#a61e2b 100%);
+  --grad-cta:linear-gradient(120deg,#a61e2b 0%,#5a1220 55%,#091327 100%);
+  --grad-foot:linear-gradient(180deg,#0b0f1d 0%,#4a1424 50%,#a61e2b 100%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--navy);font-family:var(--text);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1440px;margin:0 auto;padding:0 40px}
+h1,h2,h3{font-family:var(--head);font-weight:500;letter-spacing:-.04em;line-height:1.05}
+section{padding:120px 0 0}
+
+/* метка-плашка с красной точкой */
+.tag{display:inline-flex;align-items:center;gap:8px;background:var(--light);border-radius:4px;padding:6px 10px;font:500 13px var(--head);letter-spacing:-.2px}
+.tag::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--red)}
+.tag.dark{background:rgba(255,255,255,.08);color:#fff}
+
+/* кнопки */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 24px;border-radius:8px;font:600 16px var(--head);letter-spacing:-.3px;cursor:pointer;border:0;transition:.25s;background:var(--red);color:#fff;box-shadow:inset 0 -2px 0 rgba(0,0,0,.15)}
+.btn::before{content:"↳";font-weight:700}
+.btn:hover{background:var(--red2)}
+.btn.navy{background:var(--navy)}
+.btn.navy::before{content:none}
+.plus{flex:none;width:40px;height:40px;border-radius:4px;background:var(--navy);display:grid;place-items:center;transition:.3s}
+.plus::before,.plus::after{content:"";position:absolute;width:16px;height:1.5px;background:#fff;transition:.3s}
+.plus::after{transform:rotate(90deg)}
+.plus{position:relative}
+.open .plus{background:var(--red)}
+.open .plus::after{transform:rotate(0)}
+
+/* заголовки секций */
+.h2{font-size:clamp(34px,3.4vw,48px);margin:16px 0 20px}
+.lead-gray{color:var(--gray);font-size:15px;max-width:440px}
+
+/* ==== Шапка: плавающая белая плашка ==== */
+header{position:fixed;top:16px;left:0;right:0;z-index:50}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:20px;background:#fff;border-radius:8px;padding:8px 8px 8px 20px;box-shadow:0 4px 30px rgba(9,19,39,.12)}
+.logo{display:flex;align-items:center;gap:8px;font:700 15px var(--head);text-transform:uppercase;letter-spacing:-.3px}
+.logo::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--red)}
+.menu{display:flex;gap:24px;font:500 15px var(--head);color:var(--gray);letter-spacing:-.3px}
+.menu a:hover{color:var(--navy)}
+.bar-right{display:flex;gap:6px;align-items:center}
+.ibtn{width:40px;height:40px;border-radius:6px;background:var(--light2);display:grid;place-items:center;transition:.2s}
+.ibtn svg{width:19px;height:19px;color:var(--navy)}
+.ibtn:hover{background:#dfe0ea}
+.bar .btn{padding:11px 18px;font-size:14px}
+.burger{display:none;background:none;border:0;font-size:24px;cursor:pointer;padding:0 8px;color:var(--navy)}
+
+/* ==== Hero ==== */
+.hero{background:var(--grad-hero);color:#fff;border-radius:0 0 24px 24px;overflow:hidden;position:relative}
+.hero .wrap{position:relative;min-height:780px;display:flex;flex-direction:column;justify-content:space-between;padding-top:150px;padding-bottom:44px}
+.hero h1{font-size:clamp(44px,5.4vw,80px);max-width:640px;position:relative;z-index:2}
+.hero .sub{color:rgba(255,255,255,.72);max-width:470px;margin:26px 0 34px;font-size:17px;position:relative;z-index:2}
+.hero-photo{position:absolute;bottom:0;left:50%;width:min(520px,40vw);transform:translateX(-12%);z-index:1;pointer-events:none}
+.chips{position:absolute;right:40px;top:150px;display:flex;flex-direction:column;align-items:flex-end;gap:10px;z-index:2}
+.chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(8px);border-radius:100px;padding:8px 14px;font:500 13px var(--head);color:rgba(255,255,255,.85);cursor:pointer;transition:.2s}
+.chip:hover{background:rgba(255,255,255,.18)}
+.chip svg{width:16px;height:16px;color:currentColor}
+.hstats{display:flex;position:relative;z-index:2;margin-top:60px}
+.hstat{padding:0 34px 0 18px;border-left:1px solid rgba(255,255,255,.25)}
+.hstat b{display:block;font:500 44px/1 var(--head);letter-spacing:-.05em;margin-bottom:8px}
+.hstat span{font-size:13px;color:rgba(255,255,255,.7)}
+
+/* ==== Список-аккордеон (услуги, FAQ) ==== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.split .left{position:sticky;top:110px}
+.acc{border-top:1px solid var(--line)}
+.acc-item{border-bottom:1px solid var(--line)}
+.acc-head{display:grid;grid-template-columns:110px 1fr 40px;align-items:center;gap:10px;padding:16px 0;cursor:pointer}
+.acc-head .n{font:400 12px var(--head);color:var(--gray)}
+.acc-head h3{font-size:22px;letter-spacing:-.03em;line-height:1.2}
+.acc-body{max-height:0;overflow:hidden;transition:max-height .4s}
+.acc-body ul{list-style:none;padding:0 50px 22px 120px;color:var(--gray2);font-size:15px}
+.acc-body li{position:relative;padding-left:16px;margin-bottom:6px}
+.acc-body li::before{content:"";position:absolute;left:0;top:10px;width:5px;height:5px;border-radius:50%;background:var(--red)}
+.acc-body p{padding:0 50px 24px 0;color:var(--gray2);font-size:15px}
+.faq .acc-head{grid-template-columns:1fr 40px;padding:20px 0}
+.faq .acc-head h3{font:500 18px var(--head);letter-spacing:-.3px}
+
+/* ==== Принципы (список с номерами) ==== */
+.plist .row{display:grid;grid-template-columns:110px 1fr;gap:10px;padding:22px 0;border-top:1px solid var(--line)}
+.plist .row:last-child{border-bottom:1px solid var(--line)}
+.plist .n{font:400 12px var(--head);color:var(--gray);padding-top:6px}
+.plist h3{font-size:22px;letter-spacing:-.03em;margin-bottom:6px;line-height:1.2}
+.plist p{color:var(--gray);font-size:14px;max-width:520px}
+.mini{display:flex;align-items:center;gap:16px;background:var(--light);border-radius:12px;padding:16px 16px 16px 20px;max-width:330px;margin-top:40px}
+.mini small{color:var(--red);font:500 13px var(--head)}
+.mini b{display:block;font:500 15px/1.25 var(--head);letter-spacing:-.3px;margin-top:4px}
+.mini img{width:96px;height:96px;object-fit:cover;object-position:50% 20%;border-radius:8px}
+
+/* ==== CTA-блок с градиентом ==== */
+.cta{background:var(--grad-cta);border-radius:24px;padding:12px;display:grid;grid-template-columns:1fr 1fr;gap:12px;color:#fff}
+.cta-l{padding:36px 30px;display:flex;flex-direction:column;justify-content:space-between;gap:60px}
+.cta-l h2{font-size:clamp(30px,2.9vw,42px);letter-spacing:-.04em}
+.cta-chips{display:flex;flex-wrap:wrap;gap:8px;max-width:420px}
+.cta-r{background:var(--card);color:var(--navy);border-radius:16px;padding:36px 30px;display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.cta-r h3{font-size:22px;letter-spacing:-.03em;line-height:1.25;max-width:440px}
+.cta-r p{color:var(--gray);font-size:14px;max-width:460px;margin:16px 0 30px}
+.cta-r small{color:var(--gray);font-size:12px}
+.cta-r .mail{font:500 17px var(--head)}
+
+/* ==== Обо мне: чёрный контейнер ==== */
+.black{background:#000;border-radius:24px;padding:12px;color:#fff}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.about > div{background:var(--card);color:var(--navy);border-radius:16px;padding:24px}
+.about-l{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.about-l .tag{background:none;padding:0;align-self:start}
+.about-l img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px;grid-row:span 1}
+.quote{grid-column:1 / -1;margin-top:30px}
+.quote::before{content:"\201C";display:block;font:700 110px/0.7 Georgia,serif;color:#e1e2e6;height:46px}
+.quote p{font:500 20px/1.3 var(--head);letter-spacing:-.03em;max-width:380px}
+.about-r{display:flex;flex-direction:column;justify-content:space-between;padding:28px 24px!important}
+.about-r h2{font-size:clamp(30px,2.6vw,38px);margin-bottom:22px}
+.about-r p{color:var(--gray);font-size:14px;max-width:420px;margin-bottom:12px}
+.astats{display:flex;margin-top:50px}
+.astat{padding:0 28px 0 14px;border-left:1px solid #d9dadf}
+.astat b{display:block;font:500 36px/1 var(--head);letter-spacing:-.05em;margin-bottom:8px}
+.astat span{font-size:12px;color:var(--gray)}
+
+/* ==== Футер ==== */
+.foot{background:var(--grad-foot);color:#fff;border-radius:0 0 24px 24px;margin-top:120px}
+.foot .wrap{padding-top:60px;padding-bottom:44px}
+.foot-top{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-bottom:110px}
+.foot-top .logo{color:#fff;font-size:13px}
+.foot-top h3{font-size:clamp(22px,2vw,28px);letter-spacing:-.03em;line-height:1.25;margin-bottom:26px}
+.foot-bot{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
+.fc{display:flex;align-items:center;gap:14px;margin-top:14px}
+.fc i{width:38px;height:38px;border-radius:6px;background:#fff;display:grid;place-items:center;flex:none}
+.fc i svg{width:19px;height:19px;color:var(--red)}
+.fc small{display:block;font-size:11px;color:rgba(255,255,255,.7)}
+.fc b{font:500 20px var(--head);letter-spacing:-.3px}
+.fnav{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;font-size:14px}
+.fnav h4{font:600 12px var(--head);margin-bottom:14px}
+.fnav a{display:block;color:rgba(255,255,255,.7);margin-bottom:8px;line-height:1.3}
+.fnav a:hover{color:#fff}
+.copy{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:var(--gray);font-size:12px;padding-top:20px;padding-bottom:26px}
+
+/* ==== Модальное окно ==== */
+.modal{position:fixed;inset:0;z-index:100;background:rgba(9,19,39,.55);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px}
+.modal.show{display:flex}
+.mbox{background:#fff;border-radius:24px;width:100%;max-width:920px;display:grid;grid-template-columns:300px 1fr;max-height:92vh;overflow:auto;position:relative;padding:12px;gap:12px}
+.mside{border-radius:16px;padding:26px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:linear-gradient(180deg,transparent 45%,rgba(9,19,39,.92)),url(img/portrait.webp) center 15%/cover}
+.mside b{font:600 20px var(--head);letter-spacing:-.4px}
+.mside span{font-size:13px;color:rgba(255,255,255,.7)}
+.mmain{padding:30px 28px 26px}
+.mclose{position:absolute;top:20px;right:20px;width:40px;height:40px;border-radius:6px;background:var(--light);border:0;font-size:22px;cursor:pointer;color:var(--navy)}
+.progress{height:3px;border-radius:3px;background:var(--light);margin:18px 0 28px}
+.progress i{display:block;height:100%;border-radius:3px;background:var(--red);transition:.3s}
+.mstep{display:none}
+.mstep.active{display:block}
+.mstep h3{font-size:28px;margin-bottom:20px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opt{background:var(--light);border:1px solid transparent;border-radius:8px;padding:13px 14px;cursor:pointer;font-size:14px;transition:.2s;display:flex;gap:10px;align-items:center}
+.opt:hover{border-color:#d0b1b6}
+.opt input{accent-color:var(--red)}
+.opt.on{border-color:var(--red);background:#fff}
+.field{width:100%;background:var(--light);border:1px solid transparent;border-radius:8px;color:var(--navy);padding:15px 16px;font:15px var(--text);margin-bottom:8px}
+.field:focus{outline:none;border-color:var(--red);background:#fff}
+textarea.field{min-height:140px;resize:vertical}
+.mnav{display:flex;justify-content:space-between;margin-top:24px;gap:10px}
+.back{background:none;border:0;font:500 15px var(--head);color:var(--gray);cursor:pointer}
+.consent{font-size:12px;color:var(--gray);display:flex;gap:10px;align-items:flex-start;margin-top:6px}
+.consent input{accent-color:var(--red);margin-top:2px}
+.err{color:var(--red);font-size:13px;min-height:18px;margin-top:8px}
+
+/* появление */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+
+/* ==== Адаптив ==== */
+@media(max-width:1100px){
+  .menu{display:none}
+  .menu.open{display:flex;position:absolute;top:64px;left:40px;right:40px;flex-direction:column;background:#fff;border-radius:8px;padding:20px;box-shadow:0 10px 30px rgba(9,19,39,.15)}
+  .burger{display:block}
+  .bar .ibtn{display:none}
+  .chips{display:none}
+  .hero-photo{width:min(440px,46vw);transform:none;left:auto;right:0}
+}
+@media(max-width:860px){
+  .wrap{padding:0 16px}
+  .menu.open{left:16px;right:16px}
+  .bar .btn{display:none}
+  .hero .wrap{min-height:auto;padding-top:120px;padding-bottom:0}
+  .hero-photo{position:relative;width:100%;max-width:420px;margin:30px auto 0;right:auto}
+  .hstats{order:3;margin:30px 0 28px;flex-wrap:wrap;row-gap:20px}
+  .hstat{padding:0 20px 0 12px}
+  .hstat b{font-size:34px}
+  .split,.cta,.about,.foot-top,.foot-bot{grid-template-columns:1fr}
+  .split .left{position:static}
+  .acc-head{grid-template-columns:44px 1fr 40px}
+  .acc-body ul{padding-left:54px;padding-right:0}
+  .plist .row{grid-template-columns:44px 1fr}
+  .about-l{grid-template-columns:1fr}
+  .about-l img{max-width:360px}
+  .fnav{grid-template-columns:1fr 1fr}
+  .mbox{grid-template-columns:1fr}
+  .mside{display:none}
+  section{padding-top:80px}
+  .foot{margin-top:80px}
+  .foot-top{margin-bottom:50px}
+}
+@media(max-width:520px){
+  .opts{grid-template-columns:1fr}
+  .astats{flex-wrap:wrap;row-gap:16px}
+  .mmain{padding:20px 12px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="bar">
+      <a href="#top" class="logo">Манат Токтаулов</a>
+      <nav class="menu" id="menu">
+        <a href="#services">Услуги</a>
+        <a href="#principles">Принципы</a>
+        <a href="#about">Обо мне</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="bar-right">
+        <a class="ibtn" href="https://wa.me/77715058660" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" data-hi="WhatsappIcon"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 13.3789 2.27907 14.6926 2.78382 15.8877C3.06278 16.5481 3.20226 16.8784 3.21953 17.128C3.2368 17.3776 3.16334 17.6521 3.01642 18.2012L2 22L5.79877 20.9836C6.34788 20.8367 6.62244 20.7632 6.87202 20.7805C7.12161 20.7977 7.45185 20.9372 8.11235 21.2162C9.30745 21.7209 10.6211 22 12 22Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/><path d="M8.58815 12.3773L9.45909 11.2956C9.82616 10.8397 10.2799 10.4153 10.3155 9.80826C10.3244 9.65494 10.2166 8.96657 10.0008 7.58986C9.91601 7.04881 9.41086 7 8.97332 7C8.40314 7 8.11805 7 7.83495 7.12931C7.47714 7.29275 7.10979 7.75231 7.02917 8.13733C6.96539 8.44196 7.01279 8.65187 7.10759 9.07169C7.51023 10.8548 8.45481 12.6158 9.91948 14.0805C11.3842 15.5452 13.1452 16.4898 14.9283 16.8924C15.3481 16.9872 15.558 17.0346 15.8627 16.9708C16.2477 16.8902 16.7072 16.5229 16.8707 16.165C17 15.8819 17 15.5969 17 15.0267C17 14.5891 16.9512 14.084 16.4101 13.9992C15.0334 13.7834 14.3451 13.6756 14.1917 13.6845C13.5847 13.7201 13.1603 14.1738 12.7044 14.5409L11.6227 15.4118" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        <a class="ibtn" href="tel:+77715058660" aria-label="Позвонить"><svg viewBox="0 0 24 24" fill="none" data-hi="Call02Icon"><path d="M8.04253 9.89057L8.32962 9.54607C9.13196 8.58326 9.53312 8.10186 9.67708 7.56536C9.79932 7.10976 9.79165 6.62904 9.65494 6.17757C9.49394 5.64593 9.07762 5.17757 8.24498 4.24085C7.64122 3.56162 7.33933 3.222 6.97835 3.09096C6.67272 2.98002 6.33952 2.97023 6.0279 3.06303C5.65985 3.17264 5.33854 3.49395 4.69593 4.13656L3.87514 4.95736C3.42449 5.408 3.19917 5.63332 3.08405 5.94695C2.96892 6.26057 2.99192 6.54106 3.03791 7.10204C3.64253 14.477 9.52318 20.3577 16.8981 20.9623C17.4591 21.0083 17.7396 21.0313 18.0532 20.9161C18.3669 20.801 18.5922 20.5757 19.0428 20.125L19.8636 19.3043C20.5062 18.6616 20.8275 18.3403 20.9371 17.9723C21.03 17.6607 21.0202 17.3275 20.9092 17.0218C20.7782 16.6608 20.4386 16.359 19.7593 15.7552C18.8226 14.9226 18.3542 14.5062 17.8226 14.3452C17.3711 14.2085 16.8904 14.2009 16.4348 14.3231C15.8983 14.4671 15.4169 14.8682 14.4541 15.6706L14.1096 15.9577C11.2048 14.9894 9.00786 12.7866 8.04253 9.89057Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/></svg></a>
+        <button class="btn navy" data-open>Связаться</button>
+        <button class="burger" id="burger" aria-label="Меню">☰</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top" style="padding:0">
+  <div class="wrap">
+    <div>
+      <h1 class="rv">Защищаю ваши права в гражданских и административных делах</h1>
+      <p class="sub rv">Правовая помощь в судах и государственных органах Республики Казахстан. Более 20 лет опыта в органах прокуратуры.</p>
+      <button class="btn rv" data-open>Получить консультацию</button>
+    </div>
+    <div class="hstats rv">
+      <div class="hstat"><b>20+</b><span>лет в прокуратуре</span></div>
+      <div class="hstat"><b>9</b><span>направлений права</span></div>
+      <div class="hstat"><b>100%</b><span>личное ведение дела</span></div>
+    </div>
+    <img class="hero-photo" src="img/hero-cutout.webp" alt="Токтаулов Манат Болатбекович, юрист">
+    <div class="chips">
+      <span class="chip" data-open="Имущественные споры"><svg viewBox="0 0 24 24" fill="none" data-hi="Home01Icon"><path d="M3 11.9896V14.5C3 17.7998 3 19.4497 4.02513 20.4749C5.05025 21.5 6.70017 21.5 10 21.5H14C17.2998 21.5 18.9497 21.5 19.9749 20.4749C21 19.4497 21 17.7998 21 14.5V11.9896C21 10.3083 21 9.46773 20.6441 8.74005C20.2882 8.01237 19.6247 7.49628 18.2976 6.46411L16.2976 4.90855C14.2331 3.30285 13.2009 2.5 12 2.5C10.7991 2.5 9.76689 3.30285 7.70242 4.90855L5.70241 6.46411C4.37533 7.49628 3.71179 8.01237 3.3559 8.74005C3 9.46773 3 10.3083 3 11.9896Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>Имущественные споры</span>
+      <span class="chip" data-open="Экономические (финансовые) споры"><svg viewBox="0 0 24 24" fill="none" data-hi="ChartHistogramIcon"><path d="M21 21H10C6.70017 21 5.05025 21 4.02513 19.9749C3 18.9497 3 17.2998 3 14V3" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/><path d="M13 10L13 21" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M18 13L18 21" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M8 13L8 20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M21 7.98693C19.16 7.98693 17.1922 8.24252 15.8771 6.49346C14.3798 4.50218 11.6202 4.50218 10.1229 6.49346C8.80782 8.24252 6.84003 7.98693 5 7.98693H3" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>Экономические споры</span>
+      <span class="chip" data-open="Налоговые споры"><svg viewBox="0 0 24 24" fill="none" data-hi="TaxesIcon"><path d="M11.9991 22.001C18.9305 22.001 21.5916 19.9507 20.8914 15.001C20.3963 11.501 16.8106 8.00098 14.5001 7.00098H9.50012C7.18966 8.00098 3.60361 11.501 3.10851 15.001C2.40833 19.9507 5.06937 22.001 12.0008 22.001" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M14.0001 6.99902C15.0001 6.49902 16.0001 5.00098 16.0001 3.50098C16.0001 2.67147 15.3277 1.99902 14.4982 1.99902H9.50208C8.67257 1.99902 8.00012 2.67147 8.00012 3.50098C8.00012 5.00098 9.00012 6.49902 10.0001 6.99902" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M14.8751 17.751H14.7501M9.37512 12.251H9.25012M15.0001 12.001L9.00012 18.001M15.0001 17.751C15.0001 17.889 14.8882 18.001 14.7501 18.001C14.6121 18.001 14.5001 17.889 14.5001 17.751C14.5001 17.6129 14.6121 17.501 14.7501 17.501C14.8882 17.501 15.0001 17.6129 15.0001 17.751ZM9.50012 12.251C9.50012 12.389 9.38819 12.501 9.25012 12.501C9.11205 12.501 9.00012 12.389 9.00012 12.251C9.00012 12.1129 9.11205 12.001 9.25012 12.001C9.38819 12.001 9.50012 12.1129 9.50012 12.251Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>Налоговые споры</span>
+      <span class="chip" data-open="Военная сфера"><svg viewBox="0 0 24 24" fill="none" data-hi="Shield01Icon"><path d="M18.7088 3.49534C16.8165 2.55382 14.5009 2 12 2C9.4991 2 7.1835 2.55382 5.29116 3.49534C4.36318 3.95706 3.89919 4.18792 3.4496 4.91378C3 5.63965 3 6.34248 3 7.74814V11.2371C3 16.9205 7.54236 20.0804 10.173 21.4338C10.9067 21.8113 11.2735 22 12 22C12.7265 22 13.0933 21.8113 13.8269 21.4338C16.4576 20.0804 21 16.9205 21 11.2371L21 7.74814C21 6.34249 21 5.63966 20.5504 4.91378C20.1008 4.18791 19.6368 3.95706 18.7088 3.49534Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>Военная сфера</span>
+      <span class="chip" data-open="Исполнительное производство"><svg viewBox="0 0 24 24" fill="none" data-hi="LegalHammerIcon"><path d="M11.8333 12.1667C12.8883 13.2216 14.2778 14.2937 14.2778 14.2937L16.1825 12.3889C16.1825 12.3889 15.1105 10.9994 14.0556 9.94444C13.0006 8.8895 11.6111 7.81746 11.6111 7.81746L9.70635 9.72222C9.70635 9.72222 10.7784 11.1117 11.8333 12.1667ZM11.8333 12.1667L8.5 15.5M16.5 12.0714L13.9603 14.6111M11.9286 7.5L9.38889 10.0397" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M21 11.1833V8.28029C21 6.64029 21 5.82028 20.5959 5.28529C20.1918 4.75029 19.2781 4.49056 17.4507 3.9711C16.2022 3.6162 15.1016 3.18863 14.2223 2.79829C13.0234 2.2661 12.424 2 12 2C11.576 2 10.9766 2.2661 9.77771 2.79829C8.89839 3.18863 7.79784 3.61619 6.54933 3.9711C4.72193 4.49056 3.80822 4.75029 3.40411 5.28529C3 5.82028 3 6.64029 3 8.28029V11.1833C3 16.8085 8.06277 20.1835 10.594 21.5194C11.2011 21.8398 11.5046 22 12 22C12.4954 22 12.7989 21.8398 13.406 21.5194C15.9372 20.1835 21 16.8085 21 11.1833Z" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></svg>Исполнительное производство</span>
+      <span class="chip" data-open="Трудовые споры"><svg viewBox="0 0 24 24" fill="none" data-hi="Briefcase01Icon"><path d="M2.00127 8.5L1.99911 13.997C1.99782 17.2979 1.99717 18.9484 3.02235 19.974C4.04754 20.9996 5.69801 20.9996 8.99895 20.9997L15 20.9998C18.2994 20.9999 19.949 21 20.9741 19.9751C21.9992 18.9502 21.9996 17.3005 22.0002 14.0012L22.0013 8.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M8.49857 6.5C8.49857 5.09554 8.49857 4.39331 8.83563 3.88886C8.98154 3.67048 9.16904 3.48298 9.38743 3.33706C9.89187 3 10.5941 3 11.9986 3C13.403 3 14.1053 3 14.6097 3.33706C14.8281 3.48298 15.0156 3.67048 15.1615 3.88886C15.4986 4.39331 15.4986 5.09554 15.4986 6.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M3.99885 6.5L19.998 6.50016C21.1024 6.50023 21.998 7.39582 21.9981 8.5003C21.998 10.7093 20.2068 12.5005 17.9978 12.5006H5.99901C3.79005 12.5004 1.99876 10.7091 1.99866 8.50013C1.99876 7.39568 2.8944 6.50007 3.99885 6.5Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M9.99857 12.5V13.5C9.99857 13.965 9.99857 14.1975 10.0497 14.3882C10.1884 14.9059 10.5927 15.3102 11.1103 15.4489C11.3011 15.5 11.5336 15.5 11.9986 15.5C12.4636 15.5 12.696 15.5 12.8868 15.4489C13.4044 15.3102 13.8088 14.9059 13.9475 14.3882C13.9986 14.1975 13.9986 13.965 13.9986 13.5V12.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>Трудовые споры</span>
+      <span class="chip" data-open="Семейные споры"><svg viewBox="0 0 24 24" fill="none" data-hi="UserGroupIcon"><path d="M18.4995 20.5C18.2663 17.5685 15.8417 15.2477 12.808 15.0521L11.9995 15C11.7107 15.0076 11.4416 15.0178 11.1877 15.0298C8.18075 15.1723 5.7304 17.5974 5.49951 20.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M15.2495 9.25C15.2495 11.0449 13.7944 12.5 11.9995 12.5C10.2046 12.5 8.74952 11.0449 8.74952 9.25C8.74952 7.45507 10.2046 6 11.9995 6C13.7944 6 15.2495 7.45507 15.2495 9.25Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M5.50249 8.5C5.17908 7.99485 4.99158 7.39432 4.99158 6.75C4.99158 4.95507 6.44665 3.5 8.24157 3.5C8.68752 3.5 9.1125 3.58982 9.49939 3.75235" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M18.4963 8.5C18.8197 7.99485 19.0072 7.39432 19.0072 6.75C19.0072 4.95507 17.5521 3.5 15.7572 3.5C15.3113 3.5 14.8863 3.58982 14.4994 3.75235" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M22.0007 17.9996C21.8208 15.7374 19.9995 13.5 17.9995 13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M1.99927 17.9996C2.17923 15.7374 4.00049 13.5 6.00049 13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>Семейные споры</span>
+      <span class="chip" data-open="Жилищные споры"><svg viewBox="0 0 24 24" fill="none" data-hi="Building03Icon"><path d="M16 10L18.1494 10.6448C19.5226 11.0568 20.2092 11.2628 20.6046 11.7942C21 12.3256 21 13.0425 21 14.4761V22" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/><path d="M8 9L11 9M8 13L11 13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M12 22V19C12 18.0572 12 17.5858 11.7071 17.2929C11.4142 17 10.9428 17 10 17H9C8.05719 17 7.58579 17 7.29289 17.2929C7 17.5858 7 18.0572 7 19V22" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/><path d="M2 22L22 22" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/><path d="M3 22V6.71724C3 4.20649 3 2.95111 3.79118 2.32824C4.58237 1.70537 5.74742 2.04355 8.07752 2.7199L13.0775 4.17122C14.4836 4.57937 15.1867 4.78344 15.5933 5.33965C16 5.89587 16 6.65344 16 8.16857V22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>Жилищные споры</span>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap split">
+    <div class="left rv">
+      <span class="tag">Услуги</span>
+      <h2 class="h2">Правовая помощь в гражданских и административных делах</h2>
+      <p class="lead-gray">Разбираю ситуацию, оцениваю перспективы и риски, готовлю документы и представляю ваши интересы — от досудебной претензии до исполнения решения суда.</p>
+      <div style="margin-top:34px"><button class="btn" data-open>Обсудить задачу</button></div>
+    </div>
+    <div class="acc rv" id="svc">
+      <div class="acc-item"><div class="acc-head"><span class="n">[01]</span><h3>Имущественные споры</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Раздел и истребование имущества</li><li>Споры о праве собственности</li><li>Взыскание долгов и убытков</li><li>Споры по договорам купли-продажи, аренды, займа</li></ul></div></div>
+      <div class="acc-item"><div class="acc-head"><span class="n">[02]</span><h3>Экономические (финансовые) споры</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Споры между предпринимателями и компаниями</li><li>Взыскание дебиторской задолженности</li><li>Споры с банками и МФО</li><li>Неисполнение договорных обязательств</li></ul></div></div>
+      <div class="acc-item"><div class="acc-head"><span class="n">[03]</span><h3>Налоговые споры</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Обжалование уведомлений и результатов проверок</li><li>Споры с органами государственных доходов</li><li>Снятие ограничений и приостановлений</li></ul></div></div>
+      <div class="acc-item"><div class="acc-head"><span class="n">[04]</span><h3>Военная сфера</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Защита прав военнослужащих</li><li>Споры о выплатах, жилье и льготах</li><li>Обжалование приказов и решений командования</li></ul></div></div>
+      <div class="acc-item"><div class="acc-head"><span class="n">[05]</span><h3>Исполнительное производство</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Взыскание по решениям суда</li><li>Обжалование действий судебных исполнителей</li><li>Снятие арестов и запретов на выезд</li></ul></div></div>
+      <div class="acc-item"><div class="acc-head"><span class="n">[06]</span><h3>Трудовые споры</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Незаконное увольнение и восстановление на работе</li><li>Взыскание заработной платы и компенсаций</li><li>Дисциплинарные взыскания</li></ul></div></div>
+      <div class="acc-item"><div class="acc-head"><span class="n">[07]</span><h3>Семейные споры</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Расторжение брака и раздел имущества</li><li>Алименты</li><li>Определение места жительства детей</li></ul></div></div>
+      <div class="acc-item"><div class="acc-head"><span class="n">[08]</span><h3>Жилищные споры</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Выселение и вселение</li><li>Споры с застройщиками и КСК</li><li>Приватизация и очередность на жильё</li></ul></div></div>
+      <div class="acc-item"><div class="acc-head"><span class="n">[09]</span><h3>Неимущественные споры</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Защита чести, достоинства и деловой репутации</li><li>Компенсация морального вреда</li><li>Обжалование действий и решений госорганов</li></ul></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section>
+  <div class="wrap">
+    <div class="cta rv">
+      <div class="cta-l">
+        <h2>Чем точнее понятна ситуация — тем быстрее найдётся правильное решение</h2>
+        <div class="cta-chips">
+          <span class="chip" data-open="Имущественные споры">Имущественные</span>
+          <span class="chip" data-open="Налоговые споры">Налоговые</span>
+          <span class="chip" data-open="Трудовые споры">Трудовые</span>
+          <span class="chip" data-open="Семейные споры">Семейные</span>
+          <span class="chip" data-open="Жилищные споры">Жилищные</span>
+          <span class="chip" data-open="Исполнительное производство">Исполнительное производство</span>
+          <span class="chip" data-open="Военная сфера">Военная сфера</span>
+        </div>
+      </div>
+      <div class="cta-r">
+        <div>
+          <h3>Ответы на несколько вопросов займут пару минут и помогут подготовиться к консультации</h3>
+          <p>Опишите ситуацию, выберите вид помощи и удобный способ связи — я свяжусь с вами и предложу план действий.</p>
+          <button class="btn" data-open>Перейти к вопросам</button>
+        </div>
+        <div><small>Для оперативной связи</small><div class="mail">+7 771 505 86 60</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRINCIPLES -->
+<section id="principles">
+  <div class="wrap split">
+    <div class="left rv">
+      <span class="tag">Принципы работы</span>
+      <h2 class="h2">Опыт прокурора — на стороне клиента</h2>
+      <div class="mini">
+        <div><small>Член палаты →</small><b>юридических консультантов г. Астаны</b></div>
+        <img src="img/portrait-2.webp" alt="">
+      </div>
+    </div>
+    <div class="plist rv">
+      <div class="row"><span class="n">[01]</span><div><h3>Лично веду каждое дело</h3><p>Без передачи помощникам. Вы общаетесь напрямую с юристом, который знает все детали вашей ситуации.</p></div></div>
+      <div class="row"><span class="n">[02]</span><div><h3>Знаю систему изнутри</h3><p>Более 20 лет в органах прокуратуры: понимаю, как принимают решения суды и госорганы, и где искать слабые места позиции.</p></div></div>
+      <div class="row"><span class="n">[03]</span><div><h3>Честно оцениваю перспективы</h3><p>Ещё до начала работы говорю о рисках и шансах. Не беру дела, в которых не вижу законного пути к результату.</p></div></div>
+      <div class="row"><span class="n">[04]</span><div><h3>Документы без шаблонов</h3><p>Иски, жалобы и претензии готовлю под конкретные обстоятельства — с опорой на закон и судебную практику.</p></div></div>
+      <div class="row"><span class="n">[05]</span><div><h3>Довожу до исполнения</h3><p>Решение суда — не финал. Сопровождаю исполнительное производство, пока результат не будет получен.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="black rv">
+      <div class="about">
+        <div class="about-l">
+          <span class="tag">Обо мне</span>
+          <img src="img/office.webp" alt="Токтаулов Манат Болатбекович в рабочем кабинете">
+          <div class="quote"><p>Работаю с теми, кому важны честный разговор, личная ответственность юриста и результат, основанный на законе</p></div>
+        </div>
+        <div class="about-r">
+          <div>
+            <h2>Токтаулов Манат —<br>юрист частной практики</h2>
+            <p>Пенсионер прокуратуры, полковник юстиции в запасе. Более двадцати лет прослужил в органах прокуратуры Республики Казахстан.</p>
+            <p>Сегодня помогаю гражданам и предпринимателям в гражданских и административных спорах: консультирую, составляю документы и защищаю интересы в судах и государственных органах.</p>
+            <div style="margin-top:30px"><button class="btn" data-open>Обсудить задачу</button></div>
+          </div>
+          <div class="astats">
+            <div class="astat"><b>20+</b><span>лет в прокуратуре</span></div>
+            <div class="astat"><b>9</b><span>направлений</span></div>
+            <div class="astat"><b>3</b><span>формата помощи</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap split">
+    <div class="left rv">
+      <span class="tag">FAQ</span>
+      <h2 class="h2">Вопросы, которые обычно возникают перед началом работы</h2>
+    </div>
+    <div class="acc faq rv">
+      <div class="acc-item"><div class="acc-head"><h3>Как проходит первая консультация?</h3><span class="plus"></span></div><div class="acc-body"><p>Вы рассказываете о ситуации — в офисе, по телефону или в WhatsApp. Я задаю уточняющие вопросы, изучаю документы и объясняю возможные варианты действий.</p></div></div>
+      <div class="acc-item"><div class="acc-head"><h3>Какие документы подготовить?</h3><span class="plus"></span></div><div class="acc-body"><p>Удостоверение личности и всё, что связано с делом: договоры, переписку, решения госорганов, судебные акты, квитанции. Если не уверены — возьмите всё, разберёмся вместе.</p></div></div>
+      <div class="acc-item"><div class="acc-head"><h3>Буду ли я работать напрямую с вами?</h3><span class="plus"></span></div><div class="acc-body"><p>Да. Я лично веду каждое дело и остаюсь на связи на всех этапах — без помощников и посредников.</p></div></div>
+      <div class="acc-item"><div class="acc-head"><h3>Можно ли обратиться, если суд уже идёт?</h3><span class="plus"></span></div><div class="acc-body"><p>Да. Подключаюсь на любой стадии: в первой инстанции, при обжаловании решения или на этапе исполнения.</p></div></div>
+      <div class="acc-item"><div class="acc-head"><h3>Работаете ли вы только в Астане?</h3><span class="plus"></span></div><div class="acc-body"><p>Офис находится в Астане, но консультации и подготовку документов можно провести дистанционно. Участие в делах в других регионах обсуждается отдельно.</p></div></div>
+      <div class="acc-item"><div class="acc-head"><h3>Как определяется стоимость?</h3><span class="plus"></span></div><div class="acc-body"><p>Стоимость зависит от сложности дела и объёма работы. Точную сумму называю после первичного ознакомления с ситуацией — до начала работы.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER / CONTACTS -->
+<footer class="foot" id="contacts">
+  <div class="wrap">
+    <div class="foot-top">
+      <span class="logo">Манат Токтаулов</span>
+      <div>
+        <h3>Если ваши права нарушены или спор уже начался — не откладывайте. Давайте обсудим, как защитить ваши интересы законным путём</h3>
+        <button class="btn" data-open>Получить консультацию</button>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <div>
+        <a class="fc" href="tel:+77715058660"><i><svg viewBox="0 0 24 24" fill="none" data-hi="Call02Icon"><path d="M8.04253 9.89057L8.32962 9.54607C9.13196 8.58326 9.53312 8.10186 9.67708 7.56536C9.79932 7.10976 9.79165 6.62904 9.65494 6.17757C9.49394 5.64593 9.07762 5.17757 8.24498 4.24085C7.64122 3.56162 7.33933 3.222 6.97835 3.09096C6.67272 2.98002 6.33952 2.97023 6.0279 3.06303C5.65985 3.17264 5.33854 3.49395 4.69593 4.13656L3.87514 4.95736C3.42449 5.408 3.19917 5.63332 3.08405 5.94695C2.96892 6.26057 2.99192 6.54106 3.03791 7.10204C3.64253 14.477 9.52318 20.3577 16.8981 20.9623C17.4591 21.0083 17.7396 21.0313 18.0532 20.9161C18.3669 20.801 18.5922 20.5757 19.0428 20.125L19.8636 19.3043C20.5062 18.6616 20.8275 18.3403 20.9371 17.9723C21.03 17.6607 21.0202 17.3275 20.9092 17.0218C20.7782 16.6608 20.4386 16.359 19.7593 15.7552C18.8226 14.9226 18.3542 14.5062 17.8226 14.3452C17.3711 14.2085 16.8904 14.2009 16.4348 14.3231C15.8983 14.4671 15.4169 14.8682 14.4541 15.6706L14.1096 15.9577C11.2048 14.9894 9.00786 12.7866 8.04253 9.89057Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/></svg></i><div><small>Телефон / WhatsApp</small><b>+7 771 505 86 60</b></div></a>
+        <a class="fc" href="mailto:toktaulov.manat@mail.ru"><i><svg viewBox="0 0 24 24" fill="none" data-hi="Mail01Icon"><path d="M21.5 7.99976L14.0518 11.5596C12.747 12.1468 11.253 12.1468 9.94818 11.5596L2.5 7.99976" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M9 4H15C18.2998 4 19.9497 4 20.9749 5.02513C22 6.05025 22 7.70017 22 11V13C22 16.2998 22 17.9497 20.9749 18.9749C19.9497 20 18.2998 20 15 20H9C5.70017 20 4.05025 20 3.02513 18.9749C2 17.9497 2 16.2998 2 13V11C2 7.70017 2 6.05025 3.02513 5.02513C4.05025 4 5.70017 4 9 4Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></i><div><small>Для деловой переписки</small><b>toktaulov.manat@mail.ru</b></div></a>
+        <a class="fc" href="https://2gis.kz/astana/search/%D1%83%D0%BB.%20%D0%A2.%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%BE%204%2F1" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" fill="none" data-hi="Location01Icon"><path d="M13.6177 21.367C13.1841 21.773 12.6044 22 12.0011 22C11.3978 22 10.8182 21.773 10.3845 21.367C6.41302 17.626 1.09076 13.4469 3.68627 7.37966C5.08963 4.09916 8.45834 2 12.0011 2C15.5439 2 18.9126 4.09916 20.316 7.37966C22.9082 13.4393 17.599 17.6389 13.6177 21.367Z" stroke="currentColor" stroke-width="1.5"/><path d="M15.5 11C15.5 12.933 13.933 14.5 12 14.5C10.067 14.5 8.5 12.933 8.5 11C8.5 9.067 10.067 7.5 12 7.5C13.933 7.5 15.5 9.067 15.5 11Z" stroke="currentColor" stroke-width="1.5"/></svg></i><div><small>Офис</small><b>г. Астана, ул. Т. Шевченко, 4/1, каб. 349</b></div></a>
+      </div>
+      <div class="fnav">
+        <div><h4>Навигация</h4><a href="#services">Услуги</a><a href="#principles">Принципы</a><a href="#about">Обо мне</a><a href="#faq">FAQ</a></div>
+        <div><h4>Услуги</h4><a href="#services">Имущественные споры</a><a href="#services">Налоговые споры</a><a href="#services">Трудовые споры</a><a href="#services">Семейные споры</a></div>
+        <div><h4>&nbsp;</h4><a href="#services">Жилищные споры</a><a href="#services">Военная сфера</a><a href="#services">Исполнительное производство</a></div>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="wrap copy"><span>© <span id="yr"></span> Токтаулов Манат Болатбекович · Юрист частной практики</span><span>Член палаты юридических консультантов г. Астаны</span></div>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+  <div class="mbox">
+    <div class="mside"><b>Манат Токтаулов</b><span>Юрист · гражданское и административное право</span></div>
+    <div class="mmain">
+      <button class="mclose" id="mclose" aria-label="Закрыть">×</button>
+      <span class="tag">Запрос на консультацию · <span id="stepn">1</span> / 4</span>
+      <div class="progress"><i id="bar" style="width:25%"></i></div>
+
+      <div class="mstep active" data-step="1">
+        <h3>С чем связан ваш запрос?</h3>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="area" value="Имущественные споры">Имущественные споры</label>
+          <label class="opt"><input type="radio" name="area" value="Экономические (финансовые) споры">Экономические споры</label>
+          <label class="opt"><input type="radio" name="area" value="Налоговые споры">Налоговые споры</label>
+          <label class="opt"><input type="radio" name="area" value="Военная сфера">Военная сфера</label>
+          <label class="opt"><input type="radio" name="area" value="Исполнительное производство">Исполнительное производство</label>
+          <label class="opt"><input type="radio" name="area" value="Трудовые споры">Трудовые споры</label>
+          <label class="opt"><input type="radio" name="area" value="Семейные споры">Семейные споры</label>
+          <label class="opt"><input type="radio" name="area" value="Жилищные споры">Жилищные споры</label>
+          <label class="opt"><input type="radio" name="area" value="Неимущественные споры">Неимущественные споры</label>
+          <label class="opt"><input type="radio" name="area" value="Другое">Другое</label>
+        </div>
+      </div>
+
+      <div class="mstep" data-step="2">
+        <h3>Какая помощь нужна?</h3>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="help" value="Консультация">Консультация</label>
+          <label class="opt"><input type="radio" name="help" value="Составление документов">Составление документов</label>
+          <label class="opt"><input type="radio" name="help" value="Защита в суде">Защита в суде</label>
+          <label class="opt"><input type="radio" name="help" value="Защита в госорганах">Защита в госорганах</label>
+        </div>
+        <h3 style="margin-top:26px;font-size:22px">Насколько срочно?</h3>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="urgency" value="Срочно, есть сроки">Срочно, есть сроки</label>
+          <label class="opt"><input type="radio" name="urgency" value="В течение недели">В течение недели</label>
+          <label class="opt"><input type="radio" name="urgency" value="Не срочно">Не срочно</label>
+        </div>
+      </div>
+
+      <div class="mstep" data-step="3">
+        <h3>Кратко опишите ситуацию</h3>
+        <textarea class="field" id="desc" placeholder="Что произошло, какие есть документы, чего вы хотите добиться"></textarea>
+      </div>
+
+      <div class="mstep" data-step="4">
+        <h3>Как с вами связаться?</h3>
+        <input class="field" id="fname" placeholder="Ваше имя">
+        <input class="field" id="fphone" type="tel" placeholder="Телефон">
+        <div class="opts" style="margin:4px 0 12px">
+          <label class="opt"><input type="radio" name="via" value="WhatsApp" checked>WhatsApp</label>
+          <label class="opt"><input type="radio" name="via" value="Звонок">Звонок</label>
+        </div>
+        <label class="consent"><input type="checkbox" id="agree"> Я даю согласие на обработку персональных данных</label>
+      </div>
+
+      <div class="err" id="err"></div>
+      <div class="mnav">
+        <button class="back" id="prev" style="visibility:hidden">← Назад</button>
+        <button class="btn" id="next">Следующий вопрос</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+$('#yr').textContent=new Date().getFullYear();
+$('#burger').onclick=()=>$('#menu').classList.toggle('open');
+$$('#menu a').forEach(a=>a.onclick=()=>$('#menu').classList.remove('open'));
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+$$('.rv').forEach(el=>io.observe(el));
+
+// аккордеоны
+$$('.acc-head').forEach(h=>h.onclick=()=>{
+  const it=h.parentElement,b=it.querySelector('.acc-body'),open=it.classList.toggle('open');
+  b.style.maxHeight=open?b.scrollHeight+'px':0;
+});
+
+// модальное окно
+let step=1;const total=4,modal=$('#modal');
+function mark(){$$('.opt').forEach(o=>o.classList.toggle('on',o.querySelector('input').checked))}
+function show(n){
+  step=n;
+  $$('.mstep').forEach(s=>s.classList.toggle('active',+s.dataset.step===n));
+  $('#stepn').textContent=n;$('#bar').style.width=n/total*100+'%';
+  $('#prev').style.visibility=n>1?'visible':'hidden';
+  $('#next').textContent=n===total?'Отправить запрос':'Следующий вопрос';
+  $('#err').textContent='';
+}
+function openModal(area){
+  modal.classList.add('show');document.body.style.overflow='hidden';
+  if(area){const r=document.querySelector(`input[name=area][value="${area}"]`);if(r){r.checked=true;mark()}}
+  show(1);
+}
+function closeModal(){modal.classList.remove('show');document.body.style.overflow=''}
+$$('[data-open]').forEach(b=>b.addEventListener('click',()=>openModal(b.dataset.open)));
+$('#mclose').onclick=closeModal;
+modal.onclick=e=>{if(e.target===modal)closeModal()};
+addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+$$('.opt input').forEach(i=>i.addEventListener('change',mark));mark();
+
+const val=n=>(document.querySelector(`input[name=${n}]:checked`)||{}).value||'';
+$('#prev').onclick=()=>show(step-1);
+$('#next').onclick=()=>{
+  const err=$('#err');
+  if(step===1&&!val('area'))return err.textContent='Выберите направление';
+  if(step===2&&!val('help'))return err.textContent='Выберите вид помощи';
+  if(step<total)return show(step+1);
+  const name=$('#fname').value.trim(),phone=$('#fphone').value.trim();
+  if(!name||!phone)return err.textContent='Укажите имя и телефон';
+  if(!$('#agree').checked)return err.textContent='Нужно согласие на обработку данных';
+  const msg=['Здравствуйте! Заявка на консультацию с сайта.',
+    'Направление: '+val('area'),'Помощь: '+val('help'),
+    val('urgency')&&'Срочность: '+val('urgency'),
+    $('#desc').value.trim()&&'Ситуация: '+$('#desc').value.trim(),
+    'Имя: '+name,'Телефон: '+phone,'Удобная связь: '+val('via')].filter(Boolean).join('\n');
+  window.open('https://wa.me/77715058660?text='+encodeURIComponent(msg),'_blank');
+  closeModal();
+};
+</script>
+</body>
+</html>
