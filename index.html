@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Токтаулов Манат — юрист по гражданскому и административному праву, Астана</title>
-<meta name="description" content="Правовая помощь в сферах гражданского и административного права в Астане. Более 20 лет в органах прокуратуры. Первая консультация бесплатно. Документы, защита интересов в судах и госорганах.">
+<title>Токтаулов Манат — адвокат и налоговый консультант, Астана</title>
+<meta name="description" content="Адвокат Акмолинской областной коллегии адвокатов, налоговый консультант. 21 год службы в органах прокуратуры, полковник юстиции запаса. Защита бизнеса, уголовные дела в сфере экономики, налоговые, гражданские и административные споры. Первая консультация бесплатно.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -12,8 +12,8 @@
 /* ==== Токены, снятые с nikolaikuleshov.com ==== */
 :root{
   --navy:#091327;      /* основной тёмный: текст, кнопки-плюсы, шапка-кнопка */
-  --red:#001311;       /* акцент: кнопки, точки, ссылки */
-  --red2:#1a679b;      /* hover акцента */
+  --red:#26597c;       /* акцент: кнопки, точки, ссылки */
+  --red2:#3a76a0;      /* hover акцента */
   --gray:#898b90;      /* второстепенный текст, меню */
   --gray2:#767980;
   --light:#f3f3f5;     /* плашки-метки, карточки */
@@ -145,6 +145,10 @@ header.scrolled .hinfo{opacity:0;pointer-events:none}
 .about-r{display:flex;flex-direction:column;justify-content:space-between;padding:28px 24px!important}
 .about-r h2{font-size:clamp(30px,2.6vw,38px);margin-bottom:22px}
 .about-r p{color:var(--gray);font-size:14px;max-width:420px;margin-bottom:12px}
+.creds{list-style:none;margin:20px 0 0;display:grid;gap:10px;max-width:460px}
+.creds li{border-left:2px solid var(--red);padding:2px 0 2px 14px}
+.creds b{display:block;font:500 15px/1.3 var(--head);letter-spacing:-.2px;color:var(--navy)}
+.creds span{font-size:12px;color:var(--gray)}
 .astats{display:flex;margin-top:50px}
 .astat{padding:0 28px 0 14px;border-left:1px solid #d9dadf}
 .astat b{display:block;font:500 36px/1 var(--head);letter-spacing:-.05em;margin-bottom:8px}
@@ -242,9 +246,9 @@ textarea.field{min-height:140px;resize:vertical}
 
 <header id="hdr">
   <div class="wrap">
-    <div class="hinfo l">Астана, ул. Т. Шевченко, 4/1, каб. 349<br>Член палаты юридических консультантов</div>
+    <div class="hinfo l">Астана, ул. Т. Шевченко, 4/1, каб. 349<br>Акмолинская областная коллегия адвокатов</div>
     <div class="bar">
-      <a href="#top" class="logo"><b>Токтаулов</b><small>юрист<br>Астана</small></a>
+      <a href="#top" class="logo"><b>Токтаулов</b><small>адвокат<br>Астана</small></a>
       <button class="burger" id="burger" aria-label="Меню">Меню <i></i></button>
       <nav class="menu" id="menu">
         <a href="#services">Услуги</a>
@@ -264,14 +268,14 @@ textarea.field{min-height:140px;resize:vertical}
 <section class="hero" id="top" style="padding:0">
   <picture>
     <source media="(max-width:860px)" srcset="img/hero-tall.webp">
-    <img class="hero-bg" src="img/hero-wide.webp" alt="Токтаулов Манат Болатбекович, юрист">
+    <img class="hero-bg" src="img/hero-wide.webp" alt="Токтаулов Манат Болатбекович, адвокат">
   </picture>
   <div class="wrap">
     <div>
-      <h1 class="rv">Защищаю ваши права<br>в гражданских и<br>административных делах</h1>
-      <p class="sub rv">Правовая помощь в судах и государственных органах Республики Казахстан.<br>Более 20 лет опыта в органах прокуратуры.</p>
+      <h1 class="rv">Защищаю бизнес<br>и граждан в судах<br>и госорганах</h1>
+      <p class="sub rv">Адвокат и налоговый консультант. Полковник юстиции запаса,<br>21 год службы в органах прокуратуры Республики Казахстан.</p>
       <div class="hstats rv">
-        <div class="hstat"><b>20+</b><span>лет в прокуратуре</span></div>
+        <div class="hstat"><b>21</b><span>год в прокуратуре</span></div>
         <div class="hstat"><b>9</b><span>направлений права</span></div>
         <div class="hstat"><b>100%</b><span>личное ведение дела</span></div>
       </div>
@@ -285,20 +289,20 @@ textarea.field{min-height:140px;resize:vertical}
   <div class="wrap split">
     <div class="left rv">
       <span class="tag">Услуги</span>
-      <h2 class="h2">Правовая помощь в гражданских и административных делах</h2>
+      <h2 class="h2">Правовая защита бизнеса и граждан</h2>
       <p class="lead-gray">Разбираю ситуацию, оцениваю перспективы и риски, готовлю документы и представляю ваши интересы — от досудебной претензии до исполнения решения суда. Первая консультация — бесплатно.</p>
       <div style="margin-top:34px"><button class="btn" data-open>Обсудить задачу бесплатно</button></div>
     </div>
     <div class="acc rv" id="svc">
-      <div class="acc-item"><div class="acc-head"><span class="n">[01]</span><h3>Имущественные споры</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Раздел и истребование имущества</li><li>Споры о праве собственности</li><li>Взыскание долгов и убытков</li><li>Споры по договорам купли-продажи, аренды, займа</li></ul></div></div>
-      <div class="acc-item"><div class="acc-head"><span class="n">[02]</span><h3>Экономические (финансовые) споры</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Споры между предпринимателями и компаниями</li><li>Взыскание дебиторской задолженности</li><li>Споры с банками и МФО</li><li>Неисполнение договорных обязательств</li></ul></div></div>
-      <div class="acc-item"><div class="acc-head"><span class="n">[03]</span><h3>Налоговые споры</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Обжалование уведомлений и результатов проверок</li><li>Споры с органами государственных доходов</li><li>Снятие ограничений и приостановлений</li></ul></div></div>
-      <div class="acc-item"><div class="acc-head"><span class="n">[04]</span><h3>Военная сфера</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Защита прав военнослужащих</li><li>Споры о выплатах, жилье и льготах</li><li>Обжалование приказов и решений командования</li></ul></div></div>
-      <div class="acc-item"><div class="acc-head"><span class="n">[05]</span><h3>Исполнительное производство</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Взыскание по решениям суда</li><li>Обжалование действий судебных исполнителей</li><li>Снятие арестов и запретов на выезд</li></ul></div></div>
-      <div class="acc-item"><div class="acc-head"><span class="n">[06]</span><h3>Трудовые споры</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Незаконное увольнение и восстановление на работе</li><li>Взыскание заработной платы и компенсаций</li><li>Дисциплинарные взыскания</li></ul></div></div>
-      <div class="acc-item"><div class="acc-head"><span class="n">[07]</span><h3>Семейные споры</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Расторжение брака и раздел имущества</li><li>Алименты</li><li>Определение места жительства детей</li></ul></div></div>
-      <div class="acc-item"><div class="acc-head"><span class="n">[08]</span><h3>Жилищные споры</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Выселение и вселение</li><li>Споры с застройщиками и КСК</li><li>Приватизация и очередность на жильё</li></ul></div></div>
-      <div class="acc-item"><div class="acc-head"><span class="n">[09]</span><h3>Неимущественные споры</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Защита чести, достоинства и деловой репутации</li><li>Компенсация морального вреда</li><li>Обжалование действий и решений госорганов</li></ul></div></div>
+      <div class="acc-item"><div class="acc-head"><span class="n">[01]</span><h3>Защита бизнеса</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Представление интересов ИП, ТОО и АО</li><li>Защита бизнеса при проверках</li><li>Корпоративные и хозяйственные споры</li><li>Досудебное и судебное сопровождение</li></ul></div></div>
+      <div class="acc-item"><div class="acc-head"><span class="n">[02]</span><h3>Уголовные дела в сфере экономики</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Защита по делам об экономических преступлениях</li><li>Участие на стадии досудебного расследования</li><li>Защита в суде всех инстанций</li></ul></div></div>
+      <div class="acc-item"><div class="acc-head"><span class="n">[03]</span><h3>Налоговые и финансовые споры</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Обжалование уведомлений и результатов налоговых проверок</li><li>Споры с органами государственных доходов</li><li>Консультации по налоговому законодательству</li><li>Споры с банками и МФО</li></ul></div></div>
+      <div class="acc-item"><div class="acc-head"><span class="n">[04]</span><h3>Госзакупки и споры с госорганами</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Споры по государственным закупкам</li><li>Обжалование включения в реестр недобросовестных участников</li><li>Обжалование действий и решений госорганов</li></ul></div></div>
+      <div class="acc-item"><div class="acc-head"><span class="n">[05]</span><h3>Административные дела</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Административные дела бизнеса</li><li>Обжалование штрафов и постановлений</li><li>Административные иски к госорганам</li></ul></div></div>
+      <div class="acc-item"><div class="acc-head"><span class="n">[06]</span><h3>Гражданские и имущественные споры</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Взыскание долгов и убытков</li><li>Споры по договорам купли-продажи, аренды, займа</li><li>Споры о праве собственности и жилищные споры</li></ul></div></div>
+      <div class="acc-item"><div class="acc-head"><span class="n">[07]</span><h3>Трудовые и семейные споры</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Незаконное увольнение и взыскание заработной платы</li><li>Расторжение брака и раздел имущества</li><li>Алименты и место жительства детей</li></ul></div></div>
+      <div class="acc-item"><div class="acc-head"><span class="n">[08]</span><h3>Военное право</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Защита прав военнослужащих</li><li>Споры о выплатах, жилье и льготах</li><li>Обжалование приказов и решений командования</li></ul></div></div>
+      <div class="acc-item"><div class="acc-head"><span class="n">[09]</span><h3>Исполнительное производство</h3><span class="plus"></span></div><div class="acc-body"><ul><li>Взыскание по решениям суда</li><li>Обжалование действий судебных исполнителей</li><li>Снятие арестов и запретов на выезд</li></ul></div></div>
     </div>
   </div>
 </section>
@@ -310,13 +314,13 @@ textarea.field{min-height:140px;resize:vertical}
       <div class="cta-l">
         <h2>Чем точнее понятна ситуация — тем быстрее найдётся правильное решение</h2>
         <div class="cta-chips">
-          <span class="chip" data-open="Имущественные споры">Имущественные</span>
-          <span class="chip" data-open="Налоговые споры">Налоговые</span>
-          <span class="chip" data-open="Трудовые споры">Трудовые</span>
-          <span class="chip" data-open="Семейные споры">Семейные</span>
-          <span class="chip" data-open="Жилищные споры">Жилищные</span>
-          <span class="chip" data-open="Исполнительное производство">Исполнительное производство</span>
-          <span class="chip" data-open="Военная сфера">Военная сфера</span>
+          <span class="chip" data-open="Защита бизнеса">Защита бизнеса</span>
+          <span class="chip" data-open="Уголовные дела в сфере экономики">Уголовные дела</span>
+          <span class="chip" data-open="Налоговые и финансовые споры">Налоговые споры</span>
+          <span class="chip" data-open="Госзакупки и споры с госорганами">Госзакупки</span>
+          <span class="chip" data-open="Административные дела">Административные</span>
+          <span class="chip" data-open="Гражданские и имущественные споры">Гражданские</span>
+          <span class="chip" data-open="Военное право">Военное право</span>
         </div>
       </div>
       <div class="cta-r">
@@ -338,13 +342,13 @@ textarea.field{min-height:140px;resize:vertical}
       <span class="tag">Принципы работы</span>
       <h2 class="h2">Опыт прокурора — на стороне клиента</h2>
       <div class="mini">
-        <div><small>Член палаты →</small><b>юридических консультантов г. Астаны</b></div>
+        <div><small>Адвокат →</small><b>Акмолинская областная коллегия адвокатов</b></div>
         <img src="img/portrait-2.webp" alt="">
       </div>
     </div>
     <div class="plist rv">
-      <div class="row"><span class="n">[01]</span><div><h3>Лично веду каждое дело</h3><p>Без передачи помощникам. Вы общаетесь напрямую с юристом, который знает все детали вашей ситуации.</p></div></div>
-      <div class="row"><span class="n">[02]</span><div><h3>Знаю систему изнутри</h3><p>Более 20 лет в органах прокуратуры: понимаю, как принимают решения суды и госорганы, и где искать слабые места позиции.</p></div></div>
+      <div class="row"><span class="n">[01]</span><div><h3>Лично веду каждое дело</h3><p>Без передачи помощникам. Вы общаетесь напрямую с адвокатом, который знает все детали вашей ситуации.</p></div></div>
+      <div class="row"><span class="n">[02]</span><div><h3>Знаю систему изнутри</h3><p>21 год в органах прокуратуры: понимаю, как принимают решения суды и госорганы, и где искать слабые места позиции.</p></div></div>
       <div class="row"><span class="n">[03]</span><div><h3>Честно оцениваю перспективы</h3><p>Ещё до начала работы говорю о рисках и шансах. Не беру дела, в которых не вижу законного пути к результату.</p></div></div>
       <div class="row"><span class="n">[04]</span><div><h3>Документы без шаблонов</h3><p>Иски, жалобы и претензии готовлю под конкретные обстоятельства — с опорой на закон и судебную практику.</p></div></div>
       <div class="row"><span class="n">[05]</span><div><h3>Довожу до исполнения</h3><p>Решение суда — не финал. Сопровождаю исполнительное производство, пока результат не будет получен.</p></div></div>
@@ -360,17 +364,21 @@ textarea.field{min-height:140px;resize:vertical}
         <div class="about-l">
           <span class="tag">Обо мне</span>
           <img src="img/office.webp" alt="Токтаулов Манат Болатбекович в рабочем кабинете">
-          <div class="quote"><p>Работаю с теми, кому важны честный разговор, личная ответственность юриста и результат, основанный на законе</p></div>
+          <div class="quote"><p>Работаю с теми, кому важны честный разговор, личная ответственность адвоката и результат, основанный на законе</p></div>
         </div>
         <div class="about-r">
           <div>
-            <h2>Токтаулов Манат —<br>юрист частной практики</h2>
-            <p>Пенсионер прокуратуры, полковник юстиции в запасе. Более двадцати лет прослужил в органах прокуратуры Республики Казахстан.</p>
-            <p>Сегодня помогаю гражданам и предпринимателям в гражданских и административных спорах: консультирую, составляю документы и защищаю интересы в судах и государственных органах.</p>
+            <h2>Токтаулов Манат —<br>адвокат</h2>
+            <p>Полковник юстиции запаса, 21 год прослужил в органах прокуратуры Республики Казахстан. Член Акмолинской областной коллегии адвокатов.</p>
+            <p>Защищаю бизнес и граждан: веду уголовные дела в сфере экономики, налоговые, гражданские и административные споры, представляю интересы в судах и государственных органах.</p>
+            <ul class="creds">
+              <li><b>Лицензия на адвокатскую деятельность</b><span>№ 26009034 · Министерство юстиции РК · 2026</span></li>
+              <li><b>Квалификационное свидетельство «Налоговый консультант»</b><span>№ 00069 · Международная ассоциация налоговых аудиторов (INTA) · 2026</span></li>
+            </ul>
             <div style="margin-top:30px"><button class="btn" data-open>Первая консультация бесплатно</button></div>
           </div>
           <div class="astats">
-            <div class="astat"><b>20+</b><span>лет в прокуратуре</span></div>
+            <div class="astat"><b>21</b><span>год в прокуратуре</span></div>
             <div class="astat"><b>9</b><span>направлений</span></div>
             <div class="astat"><b>3</b><span>формата помощи</span></div>
           </div>
@@ -389,6 +397,7 @@ textarea.field{min-height:140px;resize:vertical}
     </div>
     <div class="acc faq rv">
       <div class="acc-item"><div class="acc-head"><h3>Первая консультация платная?</h3><span class="plus"></span></div><div class="acc-body"><p>Нет, первая консультация бесплатная. Вы рассказываете о ситуации — в офисе, по телефону или в WhatsApp. Я задаю уточняющие вопросы, изучаю документы и объясняю возможные варианты действий.</p></div></div>
+      <div class="acc-item"><div class="acc-head"><h3>Чем адвокат отличается от юриста?</h3><span class="plus"></span></div><div class="acc-body"><p>Адвокат работает по государственной лицензии, состоит в коллегии адвокатов и обязан хранить адвокатскую тайну. Только адвокат может быть защитником по уголовным делам.</p></div></div>
       <div class="acc-item"><div class="acc-head"><h3>Какие документы подготовить?</h3><span class="plus"></span></div><div class="acc-body"><p>Удостоверение личности и всё, что связано с делом: договоры, переписку, решения госорганов, судебные акты, квитанции. Если не уверены — возьмите всё, разберёмся вместе.</p></div></div>
       <div class="acc-item"><div class="acc-head"><h3>Буду ли я работать напрямую с вами?</h3><span class="plus"></span></div><div class="acc-body"><p>Да. Я лично веду каждое дело и остаюсь на связи на всех этапах — без помощников и посредников.</p></div></div>
       <div class="acc-item"><div class="acc-head"><h3>Можно ли обратиться, если суд уже идёт?</h3><span class="plus"></span></div><div class="acc-body"><p>Да. Подключаюсь на любой стадии: в первой инстанции, при обжаловании решения или на этапе исполнения.</p></div></div>
@@ -416,18 +425,18 @@ textarea.field{min-height:140px;resize:vertical}
       </div>
       <div class="fnav">
         <div><h4>Навигация</h4><a href="#services">Услуги</a><a href="#principles">Принципы</a><a href="#about">Обо мне</a><a href="#faq">FAQ</a></div>
-        <div><h4>Услуги</h4><a href="#services">Имущественные споры</a><a href="#services">Налоговые споры</a><a href="#services">Трудовые споры</a><a href="#services">Семейные споры</a></div>
-        <div><h4>&nbsp;</h4><a href="#services">Жилищные споры</a><a href="#services">Военная сфера</a><a href="#services">Исполнительное производство</a></div>
+        <div><h4>Услуги</h4><a href="#services">Защита бизнеса</a><a href="#services">Уголовные дела в сфере экономики</a><a href="#services">Налоговые и финансовые споры</a><a href="#services">Госзакупки</a></div>
+        <div><h4>&nbsp;</h4><a href="#services">Административные дела</a><a href="#services">Гражданские споры</a><a href="#services">Военное право</a></div>
       </div>
     </div>
   </div>
 </footer>
-<div class="wrap copy"><span>© <span id="yr"></span> Токтаулов Манат Болатбекович · Юрист частной практики</span><span>Член палаты юридических консультантов г. Астаны</span></div>
+<div class="wrap copy"><span>© <span id="yr"></span> Токтаулов Манат Болатбекович · Адвокат</span><span>Акмолинская областная коллегия адвокатов</span></div>
 
 <!-- MODAL -->
 <div class="modal" id="modal">
   <div class="mbox">
-    <div class="mside"><b>Манат Токтаулов</b><span>Юрист · гражданское и административное право<br>Первая консультация — бесплатно</span></div>
+    <div class="mside"><b>Манат Токтаулов</b><span>Адвокат · налоговый консультант<br>Первая консультация — бесплатно</span></div>
     <div class="mmain">
       <button class="mclose" id="mclose" aria-label="Закрыть">×</button>
       <span class="tag">Бесплатная консультация · <span id="stepn">1</span> / 4</span>
@@ -436,15 +445,15 @@ textarea.field{min-height:140px;resize:vertical}
       <div class="mstep active" data-step="1">
         <h3>С чем связан ваш запрос?</h3>
         <div class="opts">
-          <label class="opt"><input type="radio" name="area" value="Имущественные споры">Имущественные споры</label>
-          <label class="opt"><input type="radio" name="area" value="Экономические (финансовые) споры">Экономические споры</label>
-          <label class="opt"><input type="radio" name="area" value="Налоговые споры">Налоговые споры</label>
-          <label class="opt"><input type="radio" name="area" value="Военная сфера">Военная сфера</label>
+          <label class="opt"><input type="radio" name="area" value="Защита бизнеса">Защита бизнеса</label>
+          <label class="opt"><input type="radio" name="area" value="Уголовные дела в сфере экономики">Уголовные дела в сфере экономики</label>
+          <label class="opt"><input type="radio" name="area" value="Налоговые и финансовые споры">Налоговые и финансовые споры</label>
+          <label class="opt"><input type="radio" name="area" value="Госзакупки и споры с госорганами">Госзакупки и споры с госорганами</label>
+          <label class="opt"><input type="radio" name="area" value="Административные дела">Административные дела</label>
+          <label class="opt"><input type="radio" name="area" value="Гражданские и имущественные споры">Гражданские и имущественные споры</label>
+          <label class="opt"><input type="radio" name="area" value="Трудовые и семейные споры">Трудовые и семейные споры</label>
+          <label class="opt"><input type="radio" name="area" value="Военное право">Военное право</label>
           <label class="opt"><input type="radio" name="area" value="Исполнительное производство">Исполнительное производство</label>
-          <label class="opt"><input type="radio" name="area" value="Трудовые споры">Трудовые споры</label>
-          <label class="opt"><input type="radio" name="area" value="Семейные споры">Семейные споры</label>
-          <label class="opt"><input type="radio" name="area" value="Жилищные споры">Жилищные споры</label>
-          <label class="opt"><input type="radio" name="area" value="Неимущественные споры">Неимущественные споры</label>
           <label class="opt"><input type="radio" name="area" value="Другое">Другое</label>
         </div>
       </div>
