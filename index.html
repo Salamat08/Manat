@@ -12,8 +12,8 @@
 /* ==== Токены, снятые с nikolaikuleshov.com ==== */
 :root{
   --navy:#091327;      /* основной тёмный: текст, кнопки-плюсы, шапка-кнопка */
-  --red:#a61e2b;       /* акцент: кнопки, точки, ссылки */
-  --red2:#c12837;      /* hover акцента */
+  --red:#001311;       /* акцент: кнопки, точки, ссылки */
+  --red2:#1a679b;      /* hover акцента */
   --gray:#898b90;      /* второстепенный текст, меню */
   --gray2:#767980;
   --light:#f3f3f5;     /* плашки-метки, карточки */
@@ -42,8 +42,10 @@ section{padding:120px 0 0}
 
 /* кнопки */
 .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 24px;border-radius:8px;font:600 16px var(--head);letter-spacing:-.3px;cursor:pointer;border:0;transition:.25s;background:var(--red);color:#fff;box-shadow:inset 0 -2px 0 rgba(0,0,0,.15)}
+.btn_footer{display:inline-flex;align-items:center;gap:10px;padding:16px 24px;border-radius:8px;font:600 16px var(--head); letter-spacing:-.3px;cursor:pointer;transition:.25s;color:#0b0f1d;background:white;}
 .btn::before{content:"↳";font-weight:700}
 .btn:hover{background:var(--red2)}
+.btn_1:hover{background:var(--red2)}
 .btn.navy{background:var(--navy)}
 .btn.navy::before{content:none}
 .plus{flex:none;width:40px;height:40px;border-radius:4px;background:var(--navy);display:grid;place-items:center;transition:.3s}
@@ -403,7 +405,7 @@ textarea.field{min-height:140px;resize:vertical}
       <span class="logo">Манат Токтаулов</span>
       <div>
         <h3>Если ваши права нарушены или спор уже начался — не откладывайте. Давайте обсудим, как защитить ваши интересы законным путём</h3>
-        <button class="btn" data-open>Получить бесплатную консультацию</button>
+        <button class="btn_footer" data-open>Получить бесплатную консультацию</button>
       </div>
     </div>
     <div class="foot-bot">
@@ -514,6 +516,7 @@ function show(n){
   $('#prev').style.visibility=n>1?'visible':'hidden';
   $('#next').textContent=n===total?'Отправить запрос':'Следующий вопрос';
   $('#err').textContent='';
+  $('.mbox').scrollTop=0;
 }
 function openModal(area){
   modal.classList.add('show');document.body.style.overflow='hidden';
@@ -525,7 +528,16 @@ $$('[data-open]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();o
 $('#mclose').onclick=closeModal;
 modal.onclick=e=>{if(e.target===modal)closeModal()};
 addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
-$$('.opt input').forEach(i=>i.addEventListener('change',mark));mark();
+// на мобильных после выбора варианта прокручиваем к следующему вопросу шага или к кнопке
+const isMob=()=>matchMedia('(max-width:860px)').matches;
+function nudge(inp){
+  if(!isMob())return;
+  const groups=[...inp.closest('.mstep').querySelectorAll('.opts')],cur=inp.closest('.opts');
+  const nextG=groups.slice(groups.indexOf(cur)+1).find(g=>!g.querySelector('input:checked'));
+  const target=nextG?(nextG.previousElementSibling||nextG):$('.mnav');
+  setTimeout(()=>target.scrollIntoView({behavior:'smooth',block:nextG?'start':'end'}),120);
+}
+$$('.opt input').forEach(i=>i.addEventListener('change',()=>{mark();nudge(i)}));mark();
 
 const val=n=>(document.querySelector(`input[name=${n}]:checked`)||{}).value||'';
 $('#prev').onclick=()=>show(step-1);
