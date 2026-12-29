@@ -76,7 +76,7 @@ header{position:fixed;top:16px;left:0;right:0;z-index:50}
 .hero .wrap{position:relative;min-height:780px;display:flex;flex-direction:column;justify-content:space-between;padding-top:150px;padding-bottom:44px}
 .hero h1{font-size:clamp(44px,5.4vw,80px);max-width:640px;position:relative;z-index:2}
 .hero .sub{color:rgba(255,255,255,.72);max-width:470px;margin:26px 0 34px;font-size:17px;position:relative;z-index:2}
-.hero-photo{position:absolute;bottom:0;left:50%;width:min(520px,40vw);transform:translateX(-12%);z-index:1;pointer-events:none}
+.hero-photo{position:absolute;bottom:0;left:50%;width:min(620px,46vw);transform:translateX(-18%);z-index:1;pointer-events:none}
 .chips{position:absolute;right:40px;top:150px;display:flex;flex-direction:column;align-items:flex-end;gap:10px;z-index:2}
 .chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(8px);border-radius:100px;padding:8px 14px;font:500 13px var(--head);color:rgba(255,255,255,.85);cursor:pointer;transition:.2s}
 .chip:hover{background:rgba(255,255,255,.18)}
@@ -199,14 +199,14 @@ textarea.field{min-height:140px;resize:vertical}
   .burger{display:block}
   .bar .ibtn{display:none}
   .chips{display:none}
-  .hero-photo{width:min(440px,46vw);transform:none;left:auto;right:0}
+  .hero-photo{width:min(500px,52vw);transform:none;left:auto;right:0}
 }
 @media(max-width:860px){
   .wrap{padding:0 16px}
   .menu.open{left:16px;right:16px}
   .bar .btn{display:none}
   .hero .wrap{min-height:auto;padding-top:120px;padding-bottom:0}
-  .hero-photo{position:relative;width:100%;max-width:420px;margin:30px auto 0;right:auto}
+  .hero-photo{position:relative;width:100%;max-width:420px;margin:30px auto 0;right:auto;-webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent 100%);mask-image:linear-gradient(to bottom,#000 55%,transparent 100%)}
   .hstats{order:3;margin:30px 0 28px;flex-wrap:wrap;row-gap:20px}
   .hstat{padding:0 20px 0 12px}
   .hstat b{font-size:34px}
